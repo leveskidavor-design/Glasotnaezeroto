@@ -1,0 +1,11 @@
+{
+  "name": "Гласот на езерото — аудио водич за Охридско Езеро",
+  "short_name": "Гласот на езерото",
+  "description": "GPS аудио водич за бродски тури по Охридско Езеро",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf6ec",
+  "theme_color": "#0b4f5c",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
